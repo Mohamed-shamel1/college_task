@@ -1,0 +1,11 @@
+algorithm_a,algorithm_b,n_pairs,n_nonzero_diffs,statistic,p_raw,mean_a,mean_b,diff_mean_a_minus_b,direction,note,p_adjusted_holm,significant_raw,significant_holm,alpha
+BBOA,APO,30,14,52.0,0.9729853827944245,0.02706061212711783,0.026862791799692955,0.00019782032742487674,APO < BBOA (APO lower fitness),Two-sided Wilcoxon signed-rank test on matched seeds.,1.0,False,False,0.05
+BBOA,SBOA,30,14,46.5,0.6844698210251553,0.02706061212711783,0.026870946132159224,0.00018966599495860714,SBOA < BBOA (SBOA lower fitness),Two-sided Wilcoxon signed-rank test on matched seeds.,1.0,False,False,0.05
+BBOA,AOO,30,13,19.5,0.06202875798177971,0.02706061212711783,0.027480968687337716,-0.0004203565602198846,BBOA < AOO (BBOA lower fitness),Two-sided Wilcoxon signed-rank test on matched seeds.,0.434201305872458,False,False,0.05
+BBOA,GJA,30,12,38.5,0.9665165964249498,0.02706061212711783,0.026862791799692955,0.00019782032742487674,GJA < BBOA (GJA lower fitness),Two-sided Wilcoxon signed-rank test on matched seeds.,1.0,False,False,0.05
+APO,SBOA,30,9,15.0,0.31731050786291415,0.026862791799692955,0.026870946132159224,-8.154332466269593e-06,APO < SBOA (APO lower fitness),Two-sided Wilcoxon signed-rank test on matched seeds.,1.0,False,False,0.05
+APO,AOO,30,9,0.0,0.005934470694108594,0.026862791799692955,0.027480968687337716,-0.0006181768876447613,APO < AOO (APO lower fitness),Two-sided Wilcoxon signed-rank test on matched seeds.,0.05934470694108594,True,False,0.05
+APO,GJA,30,8,18.0,1.0,0.026862791799692955,0.026862791799692955,0.0,tie,Two-sided Wilcoxon signed-rank test on matched seeds.,1.0,False,False,0.05
+SBOA,AOO,30,5,0.0,0.04216819709715596,0.026870946132159224,0.027480968687337716,-0.0006100225551784917,SBOA < AOO (SBOA lower fitness),Two-sided Wilcoxon signed-rank test on matched seeds.,0.3373455767772477,True,False,0.05
+SBOA,GJA,30,9,15.0,0.31731050786291415,0.026870946132159224,0.026862791799692955,8.154332466269593e-06,GJA < SBOA (GJA lower fitness),Two-sided Wilcoxon signed-rank test on matched seeds.,1.0,False,False,0.05
+AOO,GJA,30,9,0.0,0.005934470694108594,0.027480968687337716,0.026862791799692955,0.0006181768876447613,GJA < AOO (GJA lower fitness),Two-sided Wilcoxon signed-rank test on matched seeds.,0.05934470694108594,True,False,0.05

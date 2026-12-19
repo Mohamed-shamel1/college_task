@@ -1,0 +1,11 @@
+algorithm_a,algorithm_b,n_pairs,n_nonzero_diffs,statistic,p_raw,mean_a,mean_b,diff_mean_a_minus_b,direction,note,p_adjusted_holm,significant_raw,significant_holm,alpha
+BBOA,APO,2,2,0.0,0.5,0.03481652748773029,0.028286967959449516,0.006529559528280771,APO < BBOA (APO lower fitness),Two-sided Wilcoxon signed-rank test on matched seeds.,1.0,False,False,0.05
+BBOA,SBOA,2,2,0.0,0.5,0.03481652748773029,0.03971938363160454,-0.004902856143874257,BBOA < SBOA (BBOA lower fitness),Two-sided Wilcoxon signed-rank test on matched seeds.,1.0,False,False,0.05
+BBOA,AOO,2,2,0.0,0.5,0.03481652748773029,0.029694835454273538,0.005121692033456748,AOO < BBOA (AOO lower fitness),Two-sided Wilcoxon signed-rank test on matched seeds.,1.0,False,False,0.05
+BBOA,GJA,2,2,1.0,1.0,0.03481652748773029,0.03594685643846812,-0.0011303289507378356,BBOA < GJA (BBOA lower fitness),Two-sided Wilcoxon signed-rank test on matched seeds.,1.0,False,False,0.05
+APO,SBOA,2,2,0.0,0.5,0.028286967959449516,0.03971938363160454,-0.011432415672155027,APO < SBOA (APO lower fitness),Two-sided Wilcoxon signed-rank test on matched seeds.,1.0,False,False,0.05
+APO,AOO,2,1,0.0,1.0,0.028286967959449516,0.029694835454273538,-0.0014078674948240222,APO < AOO (APO lower fitness),Two-sided Wilcoxon signed-rank test on matched seeds.,1.0,False,False,0.05
+APO,GJA,2,2,0.0,0.5,0.028286967959449516,0.03594685643846812,-0.007659888479018606,APO < GJA (APO lower fitness),Two-sided Wilcoxon signed-rank test on matched seeds.,1.0,False,False,0.05
+SBOA,AOO,2,2,0.0,0.5,0.03971938363160454,0.029694835454273538,0.010024548177331005,AOO < SBOA (AOO lower fitness),Two-sided Wilcoxon signed-rank test on matched seeds.,1.0,False,False,0.05
+SBOA,GJA,2,2,0.0,0.5,0.03971938363160454,0.03594685643846812,0.0037725271931364213,GJA < SBOA (GJA lower fitness),Two-sided Wilcoxon signed-rank test on matched seeds.,1.0,False,False,0.05
+AOO,GJA,2,2,0.0,0.5,0.029694835454273538,0.03594685643846812,-0.006252020984194584,AOO < GJA (AOO lower fitness),Two-sided Wilcoxon signed-rank test on matched seeds.,1.0,False,False,0.05

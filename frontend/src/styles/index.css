@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #f8f5ee;
+    color: #242821;
+  }
+
+  html[lang="en"] {
+    font-family: "Manrope", system-ui, -apple-system, sans-serif;
+  }
+
+  html[lang="ar"] {
+    font-family: "Cairo", system-ui, -apple-system, sans-serif;
+  }
+}
+
+.lab-card {
+  background-color: #fffdfa;
+  border: 1px solid #e5dfd4;
+  border-radius: 16px;
+  box-shadow: 0 2px 10px rgba(36, 40, 33, 0.04);
+}
+
+.ltr-inline {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-block;
+}
+
+.table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Range slider styling */
+input[type="range"].lab-slider {
+  accent-color: #264d40;
+}
